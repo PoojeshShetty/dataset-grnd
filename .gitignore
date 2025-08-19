@@ -1,0 +1,4 @@
+indexes
+*.sqlite
+*.bin
+*.db
